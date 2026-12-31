@@ -30,7 +30,6 @@ export const metadata= {
     type: "website",
   },
 
-
   twitter: {
     card: "summary_large_image",
     title: "Nipunn & Muskaan",
