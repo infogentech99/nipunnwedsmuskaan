@@ -12,12 +12,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata= {
-  metadataBase: new URL("https://nipunnwedsmuskaan.vercel.app/"),
+  metadataBase: new URL("https://nipunnwedsmuskaan.invitearc.com/"),
 
   openGraph: {
     title: "Nipunn & Muskaan",
     description: "Join as they begin their forever. 9, 10 & 11 Feb 2027",
-    url: "https://nipunnwedsmuskaan.vercel.app/",
+    url: "https://nipunnwedsmuskaan.invitearc.com/",
     siteName: "InviteArc",
     images: [
       {
@@ -39,7 +39,7 @@ export const metadata= {
   },
 
  other: {
-    "og:image:secure_url": "https:/nipunnwedsmuskaan.vercel.app/og.jpg",
+    "og:image:secure_url": "https://nipunnwedsmuskaan.invitearc.com/og.jpg",
     "og:image:type": "image/jpg",
   },
 };
